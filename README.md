@@ -5,7 +5,7 @@ Change the volume of the car radio with two keys while you drive: + makes it lou
 ## What you need
 
 - GTA IV Complete Edition **1.2.0.59**. Other versions have other addresses.
-- An ASI loader, for example the one of Fusion Fix.
+- An ASI loader, for example the one of [Fusion Fix](https://fusionfix.io).
 
 ## Install
 
