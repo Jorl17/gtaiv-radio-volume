@@ -7,14 +7,14 @@ My other add-ons are for GTA San Andreas. They are in [my custom GTA San Andreas
 ## What you need
 
 - GTA IV Complete Edition **1.2.0.59**. With another version, the add-on does nothing.
-- An ASI loader, for example the one of [Fusion Fix](https://fusionfix.io).
+- An [ASI loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), for example the one of [Fusion Fix](https://fusionfix.io).
 - [llvm-mingw](https://github.com/mstorsjo/llvm-mingw), to build the add-on. There is no finished file to download yet.
 
 ## Install
 
 1. Install everything under "What you need".
 2. Download this repository and build the add-on, see [Build and tests](#build-and-tests). You get the file `AppRecipes.RadioVolume.asi`.
-3. Close the game. Copy `AppRecipes.RadioVolume.asi` and `AppRecipes.RadioVolume.ini` into the folder from which your ASI loader loads, for example `plugins`.
+3. Close the game. Copy `AppRecipes.RadioVolume.asi` and `AppRecipes.RadioVolume.ini` into the folder from which your [ASI loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) loads, for example `plugins`.
 4. Start the game. Then open `AppRecipes.RadioVolume.log`, which is in the same folder. The line `On, at +6.0 dB.` means that the add-on works.
 
 To remove the add-on, delete these files.
@@ -46,7 +46,7 @@ Windows loads the game at a different address each time, so the offsets count fr
 
 ## Build and tests
 
-Put the `bin` folder of llvm-mingw in `PATH` and run this in a shell such as Git Bash:
+Put the `bin` folder of [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) in `PATH` and run this in a shell such as [Git Bash](https://git-scm.com/downloads):
 
     i686-w64-mingw32-clang -O2 -Wall -Wextra -shared -static -s -o AppRecipes.RadioVolume.asi radio_volume.c
 
